@@ -81,6 +81,7 @@ function validateDeviceFields(value: Partial<Device>): void {
 
     if (
       entityId !== undefined &&
+      entityId !== "" &&
       (typeof entityId !== "string" ||
         !ENTITY_ID_PATTERN.test(entityId))
     ) {
