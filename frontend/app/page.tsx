@@ -7,7 +7,7 @@ import {
   LogOut,
   Users,
   Map,
-  Camera,
+  Cctv,
   Eye,
   ClipboardList,
   Settings,
@@ -471,7 +471,7 @@ const zones = allZones.filter((zone) =>
     }}
     className="w-full min-w-0 aspect-square w-full flex items-center justify-center rounded-xl bg-green-600 hover:bg-green-500 transition"
   >
-    <Camera size={39} />
+    <Cctv size={39} />
   </button>
 
   {/* GATE CAMERA */}
@@ -487,17 +487,15 @@ const zones = allZones.filter((zone) =>
   </button>
 
   {/* AUDIT */}
-  {isGhostAdmin && (
-    <button
-      type="button"
-      title="Journal"
-      aria-label="Journal"
-      onClick={() => router.push("/admin/audit")}
-      className="w-full min-w-0 aspect-square w-full flex items-center justify-center rounded-xl bg-purple-600 hover:bg-purple-500 transition"
-    >
-      <ClipboardList size={39} />
-    </button>
-  )}
+  <button
+    type="button"
+    title="Journal"
+    aria-label="Journal"
+    onClick={() => router.push("/admin/audit")}
+    className="w-full min-w-0 aspect-square w-full flex items-center justify-center rounded-xl bg-purple-600 hover:bg-purple-500 transition"
+  >
+    <ClipboardList size={39} />
+  </button>
 
   {/* DEVICES */}
   {isGhostAdmin && (
@@ -653,7 +651,7 @@ const zones = allZones.filter((zone) =>
   </div>
 
   <div className="mt-1">
-    Version 2.4
+    Version 2.5
 
     {gateImage && (
 

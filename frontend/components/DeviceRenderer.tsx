@@ -13,6 +13,8 @@ import ThermostatCard from "@/components/ThermostatCard";
 import WeatherStationCard from "@/components/WeatherStationCard";
 
 import {
+  Cctv,
+  Video,
   Camera,
   CircleHelp,
   DoorOpen,
@@ -44,6 +46,8 @@ function getDeviceIcon(iconName: string) {
     fan: Fan,
     thermometer: Thermometer,
     camera: Camera,
+    cctv: Cctv,
+    video: Video,
     lock: Lock,
     unlock: Unlock,
     water: Droplets,

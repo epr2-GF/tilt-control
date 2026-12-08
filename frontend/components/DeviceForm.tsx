@@ -3,6 +3,8 @@
 import {
   ArrowRightLeft,
   Camera,
+  Cctv,
+  Video,
   CircleHelp,
   DoorOpen,
   Droplets,
@@ -89,6 +91,8 @@ const iconOptions = [
   { value: "fan", label: "Ventilateur", icon: Fan },
   { value: "thermometer", label: "Température", icon: Thermometer },
   { value: "camera", label: "Caméra", icon: Camera },
+  { value: "cctv", label: "Caméra CCTV", icon: Cctv },
+  { value: "video", label: "Caméra vidéo", icon: Video },
   { value: "lock", label: "Verrouillé", icon: Lock },
   { value: "unlock", label: "Déverrouillé", icon: Unlock },
   { value: "water", label: "Eau", icon: Droplets },

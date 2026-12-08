@@ -59,7 +59,13 @@ router.get("/audit", authMiddleware, (req, res) => {
       });
     }
 
-    return res.json([...logs].reverse());
+    const visibleLogs = isGhostAdmin(user)
+  ? logs
+  : logs.filter(
+      (log: any) => log.actor !== "GhostAdmin"
+    );
+
+return res.json([...visibleLogs].reverse());
   } catch (error) {
     console.error("Failed to read audit log", error);
 
